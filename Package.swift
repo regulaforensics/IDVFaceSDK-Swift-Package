@@ -7,7 +7,7 @@ let binaryTargetName = "IDVFaceSDKNightly"
 let package = Package(
     name: packageName,
     platforms: [
-        .iOS(.v15)
+        .iOS("16.0")
     ],
     products: [
         .library(
@@ -19,19 +19,19 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2158-nightly"
+            from: "4.0.2162-nightly"
         ),
         .package(
             name: "FaceSDK",
             url: "https://github.com/regulaforensics/FaceSDK-Swift-Package.git",
-            from: "8.5.5385-nightly"
+            from: "8.5.5402-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVFaceSDKNightly/4.0.4250/IDVFaceSDKNightly-4.0.4250.zip",
-            checksum: "6c85b3a767143e472337337934ecb70132fa61dd09b4e7f74d2fc18baf634d5d"
+            url: "https://pods.regulaforensics.com/Nightly/IDVFaceSDKNightly/4.0.4257/IDVFaceSDKNightly-4.0.4257.zip",
+            checksum: "d086b2f1c2194a96471c2521917705df01d9ab8c954f9428fdcc78df3c362424"
         ),
         .target(
             name: "\(packageName)Common",
