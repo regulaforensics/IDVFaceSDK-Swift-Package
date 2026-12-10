@@ -19,19 +19,19 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2170-nightly"
+            from: "4.0.2172-nightly"
         ),
         .package(
             name: "FaceSDK",
             url: "https://github.com/regulaforensics/FaceSDK-Swift-Package.git",
-            from: "8.6.5443-nightly"
+            from: "8.6.5451-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVFaceSDKNightly/4.0.4295/IDVFaceSDKNightly-4.0.4295.zip",
-            checksum: "c3e3071ce9513d438f62151fae6ce8368245ea1705549ac537868f68a10b4a07"
+            url: "https://pods.regulaforensics.com/Nightly/IDVFaceSDKNightly/4.0.4300/IDVFaceSDKNightly-4.0.4300.zip",
+            checksum: "1dba241de48545a9a66a52ee396d68e5779546fe7241298f6ce5bcd459158a0c"
         ),
         .target(
             name: "\(packageName)Common",
